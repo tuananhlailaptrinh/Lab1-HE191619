@@ -1,0 +1,207 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f4ff;
+  min-height: 100vh;
+  margin: 0;
+}
+
+#root {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  width: 100%;
+  padding: 2rem;
+}
+
+
+.container {
+  background: #ffffff;
+  border-radius: 1.5rem;
+  border: 1.5px solid #e2e8f0;
+  padding: 2.5rem 2rem;
+  max-width: 420px;
+  width: 100%;
+  box-shadow: 0 20px 60px rgba(99, 102, 241, 0.12);
+  text-align: center;
+  transition: background 0.4s, color 0.4s, border-color 0.4s;
+}
+
+
+.container.dark {
+  background: #1e293b;
+  border-color: #334155;
+  color: #e2e8f0;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+}
+
+.container.dark p,
+.container.dark strong {
+  color: #e2e8f0;
+}
+
+.container.dark .hobbies-section > p {
+  color: #94a3b8;
+}
+
+.container.dark .hobbies-list li {
+  background: #312e81;
+  color: #a5b4fc;
+  border-color: #4338ca;
+}
+
+.container.dark .like-count {
+  color: #94a3b8;
+}
+
+
+.container p {
+  color: #64748b;
+  font-size: 0.95rem;
+  margin-bottom: 0.6rem;
+  line-height: 1.6;
+}
+
+.container p strong {
+  color: #1e293b;
+  font-weight: 600;
+}
+
+
+.hobbies-section {
+  margin: 1rem 0;
+  text-align: left;
+}
+
+.hobbies-section > p {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #94a3b8;
+  font-weight: 600;
+  margin-bottom: 0.6rem;
+}
+
+.hobbies-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.hobbies-list li {
+  background: #eef2ff;
+  color: #6366f1;
+  border: 1px solid #c7d2fe;
+  border-radius: 0.5rem;
+  padding: 0.3rem 0.75rem;
+  font-size: 0.82rem;
+  font-weight: 500;
+}
+
+
+.avatar-section {
+  margin-top: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.avt {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #6366f1;
+}
+
+
+.like-count {
+  font-size: 0.85rem;
+  color: #64748b;
+  margin: 0;
+}
+
+.like-count strong {
+  color: #1e293b;
+}
+
+
+.follow-btn,
+.like-btn,
+.darkmode-btn {
+  width: 100%;
+  padding: 0.55rem 1.5rem;
+  border-radius: 0.75rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.25s;
+}
+
+
+.follow-btn {
+  background: transparent;
+  color: #6366f1;
+  border: 2px solid #6366f1;
+}
+
+.follow-btn:hover {
+  background: #eef2ff;
+}
+
+.follow-btn.following {
+  background: #6366f1;
+  color: #ffffff;
+}
+
+.follow-btn.following:hover {
+  background: #4f46e5;
+}
+
+
+.like-btn {
+  background: transparent;
+  color: #6366f1;
+  border: 2px solid #6366f1;
+}
+
+.like-btn:hover {
+  background: #eef2ff;
+}
+
+.like-btn.liked {
+  background: #6366f1;
+  color: #ffffff;
+}
+
+.like-btn.liked:hover {
+  background: #4f46e5;
+}
+
+
+.darkmode-btn {
+  background: transparent;
+  color: #64748b;
+  border: 2px solid #e2e8f0;
+}
+
+.darkmode-btn:hover {
+  background: #f1f5f9;
+}
+
+.container.dark .darkmode-btn {
+  color: #94a3b8;
+  border-color: #334155;
+}
+
+.container.dark .darkmode-btn:hover {
+  background: #334155;
+}
